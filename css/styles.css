@@ -1,0 +1,12 @@
+body {
+    background-color: lightgrey;
+}
+header {
+    background-color: aqua;
+    color: blue;
+}
+
+.header {
+    background-color: lightgray;
+    color: darkgoldenrod;
+}
